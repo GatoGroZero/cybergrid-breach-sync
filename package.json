@@ -33,7 +33,7 @@
     "better-sqlite3": "^13.0.3",
     "express": "^5.3.0",
     "express-rate-limit": "^8.7.1",
-    "helmet": "^8.3.0",
+    "helmet": "^9.0.0",
     "jose": "^6.2.13",
     "socket.io": "^4.8.4",
     "zod": "^4.6.7"
